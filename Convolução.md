@@ -25,7 +25,42 @@ Nesse mundo distópico devido à ingerência dos órgãos estatais, comandadas p
 
 Nesse cenário alarmante, você, que nunca trocou comprovante de vacina de varíola dos macacos por uma Santana 2.0 amarelo rebaixado, respeita o pronome das pessoas e, assim como Celso Portiolli, nada tem a ver com o atentado de 11 de setembro, é contactado por Cuca, filho da presidenta, para organizar, sem desperdícios e picuinhas o tratamentos dos Sugmados.
 
-Com a maior taxa de mortalidade de SUg-MA, agora o tratamento é trifásico (em três fases), no primeiro dia é necessário tomar três comprimidos, no segundo dois e no terceiro somente um comprimido. Além disso, a maior transmissibilidade do micróbio fez com que em 3 dados dias, você recebesse, respectivamente 80085, 5318008 e 25806975 Sugmados. Seu dever é calcular a quantidade necessária de comprimidos para dar fim ao SUg-MA. (Afim de não usar números grandes vamos chamar o número de pacientes de n1, n2, n3). Como faz isso?
+Com a maior taxa de mortalidade de SUg-MA, agora o tratamento é trifásico (em três fases), no primeiro dia é necessário tomar três comprimidos, no segundo dois e no terceiro somente um comprimido. Além disso, a maior transmissibilidade do micróbio fez com que em 3 dados dias, você recebesse, respectivamente 80085, 5318008 e 258069758 Sugmados. Seu dever é calcular a quantidade necessária de comprimidos, em cada dia, para dar fim ao SUg-MA. Sabendo que assim que chegam os pacientes começam a ser tratados, quantos dias serão necessários para tratar todos os pacientes? E quantos comprimidos? 
+(Afim de não usar números grandes vamos fingir que só temos 4, 5 e 6 pacientes em cada dia, respectivamente)
+
+
+<details>
+  <summary>Dias de tratamento necessários para tratar todos os pacientes</summary>
+Serão necessários 5 dias para tratar todos os pacientes pois os pacientes que chegaram no terceiro dia receberão medicamentos no dia 3, 4 e 5
+</details>
+
+
+<details>
+  <summary>Como descobrir o total de comprimidos</summary>
+1. Colocamos a quantidade de comprimidos necessários e a quantidade de pacientes em duas tabelas:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387116-62bb3f3c-097f-4739-b3ba-052ff8bac5ae.png)
+
+
+2. Invertemos uma dessas tabelas:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387248-5a3e266a-699c-402e-8ff0-aa210b66f1cb.png)
+
+3. Deslocamos as tabelas de forma que fique claro quanto medicamento será gasto em cada dia:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387501-2e81858d-6ab7-42cb-801e-07fef4930442.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387507-252426fe-0506-4e90-a3f8-aa37f1beca89.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387524-7f221131-e840-47e2-abcd-f92afc1daf26.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387472-0f102e60-3ee5-4446-ad31-8a6dbc33337e.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179387486-280c97c8-b473-4f4c-beac-9b42d3e480f1.png)
+
+Entendeu? Parabéns, você acaba de inventar a convolução!
+
+</details>
+
+
+
+
 
 
  

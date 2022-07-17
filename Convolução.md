@@ -83,7 +83,7 @@ Vamos recapitular o que é, de fato, uma convolução em uma dimensão:
 > Fazemos a multiplicação item a item dos valores dos vetores e somamos eles.
 > Adicionamos este valor à um novo vetor
 
-O entendimento da convolução com duas dimensões a partir da primeira é simples. De forma semelhante ao caso unidimensional, agora utilizamos um matriz para percorrer as coordenadas de outra, fazendo o produto dos respectivos itens e depois somando seus resultados.
+O entendimento da convolução com duas dimensões a partir da primeira é simples. De forma semelhante ao caso unidimensional, agora utilizamos um matriz para percorrer as coordenadas de outra, fazendo o produto dos respectivos itens e depois somando seus resultados. Veja que posicionamos o centro de nosso Kernel em uma posição, e é a posição do centro do Kernel que determinará qual posição da matriz resultado será atualizada. Portanto, o tamanho do Kernel, para nós, é sempre ímpar.
 
 ![image](https://user-images.githubusercontent.com/62638872/179387901-c72c1d14-c4c1-456f-9893-c7f8283cac33.png)
 

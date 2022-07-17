@@ -27,6 +27,7 @@ Seria essa a norma do vetor?[🤔](https://emojipedia.org/thinking-face/)
 
 Por fim, a imagem original e o contorno obtido como resultado da convolução de Prewitt
 
+![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423388-3205fed4-1cf2-4aa2-93e7-0482c1d5bc6a.jpg)
 ![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423068-5a030f89-04a8-4a65-acca-fb29c5e1e0c2.jpg)
 
 
@@ -38,9 +39,9 @@ Os operadores de Sobel são obtidos através das derivadas discretas em relaçã
 
 Comparando a mesma imagem obtida através da convolução de operadores de Sobel, à esquerda, com os obtidos com operadores de Prewitt, à direita:
 
-![sobel](https://user-images.githubusercontent.com/62638872/179423084-8129da65-5a0a-4f07-af77-3912b5e312d4.jpg)
+![sobel](https://user-images.githubusercontent.com/62638872/179423379-05ff02e4-6f8b-4b8e-bc04-99d344f96c8c.jpg)
+![PREWITT1](https://user-images.githubusercontent.com/62638872/179423382-5d24398e-c071-4d23-bda4-bf574b2aae10.jpg)
 
-![PREWITT1](https://user-images.githubusercontent.com/62638872/179423064-fdfdc72d-d545-4aa6-8850-484d6d1224e6.jpg)
 
 ### Fontes
 

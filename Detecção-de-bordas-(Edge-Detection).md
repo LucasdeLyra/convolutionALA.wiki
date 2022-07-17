@@ -15,9 +15,9 @@ Como dito anteriormente, a maior parte das técnicas de detecção de bordas uti
 
 Aplicando convolução com estes dois vetores sobre uma imagem temos: 
 
-![gx](https://user-images.githubusercontent.com/62638872/179423052-e6af9808-1076-45c8-bd99-66e6d9922da8.jpg)
-![gy](https://user-images.githubusercontent.com/62638872/179423055-37f10087-bf87-4455-8d21-ba49f6ac848b.jpg)
 
+![gx](https://user-images.githubusercontent.com/62638872/179423418-c97c50cb-199c-4860-b061-5290edfe6f94.jpg)
+![gy](https://user-images.githubusercontent.com/62638872/179423421-0e3832a0-d1be-4a69-952c-e3a35f541b97.jpg)
 
 Após obter as componente verticais e horizontais, aplicamos a seguinte fórmula para determinar a intensidade(quão perto do branco) do novo pixel:
 
@@ -27,8 +27,9 @@ Seria essa a norma do vetor?[🤔](https://emojipedia.org/thinking-face/)
 
 Por fim, a imagem original e o contorno obtido como resultado da convolução de Prewitt
 
-![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423388-3205fed4-1cf2-4aa2-93e7-0482c1d5bc6a.jpg)
-![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423068-5a030f89-04a8-4a65-acca-fb29c5e1e0c2.jpg)
+
+![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423409-bbb6576a-4a78-4bb4-81e4-30701cf6777c.jpg)
+![PREWITT1](https://user-images.githubusercontent.com/62638872/179423410-43e5f868-dd33-44ee-96f7-4b63761f8fb8.jpg)
 
 
 ## Operador de Sobel

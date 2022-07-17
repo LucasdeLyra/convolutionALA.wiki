@@ -57,6 +57,8 @@ Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela 
 
 [Como box-filter funciona](https://stackoverflow.com/questions/36161572/how-does-the-box-filter-look-like-surf-dob)
 
+[Blur de Gauss](https://en.wikipedia.org/wiki/Gaussian_blur)
+
 [Imagem do Rick Astley](https://supersmartphones.plu7.com/2366/aleatorio/gracas-a-rickroll-never-gonna-give-you-up-atinge-recorde-no-youtube/)
 
 [Imagem do ursinho](https://www.researchgate.net/figure/A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_fig3_236121083)

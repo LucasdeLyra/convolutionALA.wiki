@@ -87,7 +87,7 @@ O entendimento da convolução com duas dimensões a partir da primeira é simpl
 
 ![image](https://user-images.githubusercontent.com/62638872/179387901-c72c1d14-c4c1-456f-9893-c7f8283cac33.png)
 
-Perceba que a convolução é muito semelhante ao produto interno mas com matrizes ao invés de vetores. O item de posição 11 é multiplicado com o item de posição 11 do Kernel, o item de posição 12 é multiplicado com o item de posição 12 do Kernel, e assim por diante.
+Perceba que a convolução é muito semelhante ao produto interno mas com matrizes ao invés de vetores. O item de posição 11 é multiplicado com o item de posição 11 do Kernel, o item de posição 12 é multiplicado com o item de posição 12 do Kernel, e assim por diante. Após isso tudo, soma-se todas as parcelas e adicionamos este valor à nossa nova matriz.
 
 ![Imagem de um Kernel 3x3 fazendo a convolução de uma matriz 5x5 e retornando uma matriz 3x3](https://user-images.githubusercontent.com/62638872/179387799-ff9417da-bb0f-485a-a1f1-f1839dc9140a.gif)
 

@@ -55,7 +55,3 @@ Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_Q320](https://user-images.githubusercontent.com/62638872/179393459-9cf67e8d-f0a4-474d-b7ad-500335ca3ae1.jpg)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![gaussiannoisenotcroped0](https://user-images.githubusercontent.com/62638872/179393612-6a5c3be3-5539-426f-9660-276362804f3d.jpg)
 
-# Detecção de bordas (Edge Detection)
-
-
-

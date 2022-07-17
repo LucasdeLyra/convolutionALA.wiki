@@ -15,8 +15,9 @@ Como dito anteriormente, a maior parte das técnicas de detecção de bordas uti
 
 Aplicando convolução com estes dois vetores sobre uma imagem temos: 
 
-![gx](https://user-images.githubusercontent.com/62638872/179422334-3141bfb1-7678-4539-8860-b2d5c12d25ae.jpg)
-![gy](https://user-images.githubusercontent.com/62638872/179422336-29cbfb00-3a31-4d23-bd6c-0a228f80fc85.jpg)
+![gx](https://user-images.githubusercontent.com/62638872/179423052-e6af9808-1076-45c8-bd99-66e6d9922da8.jpg)
+![gy](https://user-images.githubusercontent.com/62638872/179423055-37f10087-bf87-4455-8d21-ba49f6ac848b.jpg)
+
 
 Após obter as componente verticais e horizontais, aplicamos a seguinte fórmula para determinar a intensidade(quão perto do branco) do novo pixel:
 
@@ -26,8 +27,8 @@ Seria essa a norma do vetor?[🤔](https://emojipedia.org/thinking-face/)
 
 Por fim, a imagem original e o contorno obtido como resultado da convolução de Prewitt
 
-![PREWITT1](https://user-images.githubusercontent.com/62638872/179422388-716702f6-9a4a-4582-ad75-9605ffcaaa95.jpg)
-![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179422382-14682cd6-f637-4c42-b319-86b5eb0ea3de.jpg)
+![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179423068-5a030f89-04a8-4a65-acca-fb29c5e1e0c2.jpg)
+
 
 ## Operador de Sobel
 Os operadores de Sobel são obtidos através das derivadas discretas em relação ao pixel central do Kernel. Desta forma, ao contrário do operador de Prewitt, o operador de Sobel discrimina pela proximidade ao píxel central, dando mais valor aos pixels adjacentes. Os operadores de Sobel são:
@@ -36,16 +37,32 @@ Os operadores de Sobel são obtidos através das derivadas discretas em relaçã
 
 
 Comparando a mesma imagem obtida através da convolução de operadores de Sobel, à esquerda, com os obtidos com operadores de Prewitt, à direita:
+![sobel](https://user-images.githubusercontent.com/62638872/179423084-8129da65-5a0a-4f07-af77-3912b5e312d4.jpg)
 
-![sobel](https://user-images.githubusercontent.com/62638872/179422529-6ac5e5c0-8f11-486c-8166-2beaf5b061dd.jpg)
-![PREWITT1](https://user-images.githubusercontent.com/62638872/179422533-38d3a307-1172-4b1d-84d1-c7a7568359fe.jpg)
+
+![PREWITT1](https://user-images.githubusercontent.com/62638872/179423064-fdfdc72d-d545-4aa6-8850-484d6d1224e6.jpg)
 
 ### Fontes
-https://en.wikipedia.org/wiki/Difference_quotient
-https://en.wikipedia.org/wiki/Recurrence_relation#difference_operator
-https://en.wikipedia.org/wiki/Roberts_cross
-https://en.wikipedia.org/wiki/Sobel_operator
-https://en.wikipedia.org/wiki/Prewitt_operator
-https://en.wikipedia.org/wiki/Image_gradient
-https://en.wikipedia.org/wiki/Partial_derivative
-https://en.wikipedia.org/wiki/Finite_difference
+
+[Operador de Sobel](https://en.wikipedia.org/wiki/Sobel_operator)
+
+[Explicação de Sobel](https://nrsyed.com/2018/02/18/edge-detection-in-images-how-to-derive-the-sobel-operator/)
+
+[Operador de Prewitt](https://en.wikipedia.org/wiki/Prewitt_operator)
+
+[Gradiente de Image](https://en.wikipedia.org/wiki/Image_gradient)
+
+[Derivadas Parciais](https://en.wikipedia.org/wiki/Partial_derivative)
+
+[Diferenças Finitas](https://en.wikipedia.org/wiki/Finite_difference)
+
+[Quociente da Diferença](https://en.wikipedia.org/wiki/Difference_quotient)
+
+
+
+
+
+
+
+
+

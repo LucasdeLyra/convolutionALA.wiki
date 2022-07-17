@@ -3,7 +3,7 @@ Dentre alguns usos da borragem estão:
 
 
 * Diminuir o tamanho das imagens, ajudando na compactação
-* Diminuir o ruído, pixels mortos, e outros barulhos que possam existir
+* Diminuir o ruído, pixels mortos, e outras interferências que possam existir
 * Uso na fotografia para realçar elementos que o artista achar pertinente
 
 

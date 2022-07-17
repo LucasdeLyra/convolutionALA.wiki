@@ -8,7 +8,7 @@ Dentre alguns usos da borragem estão:
 
 
 # Blur de Média
-O Blur de Média é obtido através da média dos pixels adjacentes, podendo ser eles todos os que estão ao redor do pixel central, incluindo diagonais e ele mesmo (chamado de Box Blur), ou somente aqueles imediatamente aos seus lados:
+O Blur de Média é obtido através da convolução de uma matriz de média dos pixels adjacentes, podendo ser eles todos os que estão ao redor do pixel central, incluindo diagonais e ele mesmo (chamado de Box Blur), ou somente aqueles imediatamente aos seus lados:
 
  
  
@@ -42,7 +42,7 @@ Desta forma, alguns tipos de margens se tornaram populares:
 
 
 # Blur de Gauss
-Um Blur de Gauss é obtido através da aplicação de um Kernel obtido através de uma função de Gauss, do tipo:
+Um Blur de Gauss é obtido através da aplicação de um Kernel gerado através de uma função de Gauss, do tipo:
 
 {\displaystyle G(x,y)={\frac {1}{2\pi \sigma ^{2}}}e^{-{\frac {x^{2}+y^{2}}{2\sigma ^{2}}}}}
 
@@ -50,7 +50,7 @@ Uma função de Gauss de duas dimensões é obtida através do produto de duas f
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![CodeCogsEqn (7)](https://user-images.githubusercontent.com/62638872/179392969-00f6c376-c588-4144-a483-76870f7926e0.gif)
 
-Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela borragem de Gauss, à direita:
+Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela borragem de Gauss, à direita, podemos ver a eficiência deste tipo de borragem:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_Q320](https://user-images.githubusercontent.com/62638872/179393459-9cf67e8d-f0a4-474d-b7ad-500335ca3ae1.jpg)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![gaussiannoisenotcroped0](https://user-images.githubusercontent.com/62638872/179393612-6a5c3be3-5539-426f-9660-276362804f3d.jpg)

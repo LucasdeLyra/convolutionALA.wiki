@@ -9,10 +9,36 @@ Um gradiente de uma imagem nada mais é do que quanto, em que direção e sentid
 
 
 ## Operador de Prewitt
-Como dito anteriormente, a maior parte das técnicas de detecção de bordas utilizam-se de gradientes com as derivadas discretas para poder identificar as margens de um objeto. Os Operadores de Prewitt são matrizes quadradas, como devem ser nossos Kernels, com 3 vetores que determinam a primeira derivada discreta de um conjunto de pixels. Os dois operadores de Prewitt são:
+Como dito anteriormente, a maior parte das técnicas de detecção de bordas utilizam-se de gradientes com as derivadas discretas para poder identificar as margens de um objeto. Os Operadores de Prewitt são matrizes quadradas, como devem ser nossos Kernels, os operadores de Prewitt não discriminam por proximidade do pixel a ser alterado. Os dois operadores de Prewitt são:
+
+![CodeCogsEqn (8)](https://user-images.githubusercontent.com/62638872/179422300-e4e1f153-cd86-4bff-a8e4-17bce60b4484.gif)
+
+Aplicando convolução com estes dois vetores sobre uma imagem temos: 
+
+![gx](https://user-images.githubusercontent.com/62638872/179422334-3141bfb1-7678-4539-8860-b2d5c12d25ae.jpg)
+![gy](https://user-images.githubusercontent.com/62638872/179422336-29cbfb00-3a31-4d23-bd6c-0a228f80fc85.jpg)
+
+Após obter as componente verticais e horizontais, aplicamos a seguinte fórmula para determinar a intensidade(quão perto do branco) do novo pixel:
+
+![CodeCogsEqn (9)](https://user-images.githubusercontent.com/62638872/179422357-25ca9b01-50ec-48cc-80a7-966b6a2d4fe8.gif)
+
+Seria essa a norma do vetor?[🤔](https://emojipedia.org/thinking-face/)
+
+Por fim, a imagem original e o contorno obtido como resultado da convolução de Prewitt
+
+![PREWITT1](https://user-images.githubusercontent.com/62638872/179422388-716702f6-9a4a-4582-ad75-9605ffcaaa95.jpg)
+![FWYljkhWIAALcAX](https://user-images.githubusercontent.com/62638872/179422382-14682cd6-f637-4c42-b319-86b5eb0ea3de.jpg)
+
+## Operador de Sobel
+Os operadores de Sobel são obtidos através das derivadas discretas em relação ao pixel central do Kernel. Desta forma, ao contrário do operador de Prewitt, o operador de Sobel discrimina pela proximidade ao píxel central, dando mais valor aos pixels adjacentes. Os operadores de Sobel são:
+
+![CodeCogsEqn (10)](https://user-images.githubusercontent.com/62638872/179422495-50cce631-0e89-45db-b631-62db310ab6ad.gif)
 
 
+Comparando a mesma imagem obtida através da convolução de operadores de Sobel, à esquerda, com os obtidos com operadores de Prewitt, à direita:
 
+![sobel](https://user-images.githubusercontent.com/62638872/179422529-6ac5e5c0-8f11-486c-8166-2beaf5b061dd.jpg)
+![PREWITT1](https://user-images.githubusercontent.com/62638872/179422533-38d3a307-1172-4b1d-84d1-c7a7568359fe.jpg)
 
 ### Fontes
 https://en.wikipedia.org/wiki/Difference_quotient

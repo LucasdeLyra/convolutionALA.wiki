@@ -108,6 +108,8 @@ A convolução tem aplicação em áreas como probabilidade, estatística, visã
 ![image](https://user-images.githubusercontent.com/62638872/179389274-676d6fc3-3ed0-40f5-8494-b93c650df972.png)
 
 ### Fontes
-https://en.wikipedia.org/wiki/Convolution
-https://e2eml.school/how_convolutional_neural_networks_work.html
-https://betterexplained.com/articles/intuitive-convolution/
+[Convolução](https://en.wikipedia.org/wiki/Convolution)
+
+[Como redes neurais convolucionais funcionam](https://e2eml.school/how_convolutional_neural_networks_work.html)
+
+[Noção intuitiva de convolução](https://betterexplained.com/articles/intuitive-convolution/)

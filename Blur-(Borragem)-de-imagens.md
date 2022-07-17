@@ -56,3 +56,4 @@ Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela 
 https://medium.com/analytics-vidhya/2d-convolution-using-python-numpy-43442ff5f381
 https://stackoverflow.com/questions/36161572/how-does-the-box-filter-look-like-surf-dob
 https://supersmartphones.plu7.com/2366/aleatorio/gracas-a-rickroll-never-gonna-give-you-up-atinge-recorde-no-youtube/
+https://www.researchgate.net/figure/A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_fig3_236121083

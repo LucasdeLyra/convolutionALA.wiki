@@ -53,7 +53,13 @@ Comparação de uma imagem que pontilhada, à esquerda, com uma que passou pela 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![gaussiannoisenotcroped0](https://user-images.githubusercontent.com/62638872/179393612-6a5c3be3-5539-426f-9660-276362804f3d.jpg)
 
 ### Fontes
-https://medium.com/analytics-vidhya/2d-convolution-using-python-numpy-43442ff5f381
-https://stackoverflow.com/questions/36161572/how-does-the-box-filter-look-like-surf-dob
-https://supersmartphones.plu7.com/2366/aleatorio/gracas-a-rickroll-never-gonna-give-you-up-atinge-recorde-no-youtube/
-https://www.researchgate.net/figure/A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_fig3_236121083
+[Convolução com python](https://medium.com/analytics-vidhya/2d-convolution-using-python-numpy-43442ff5f381)
+
+[Como box-filter funciona](https://stackoverflow.com/questions/36161572/how-does-the-box-filter-look-like-surf-dob)
+
+[Imagem do Rick Astley](https://supersmartphones.plu7.com/2366/aleatorio/gracas-a-rickroll-never-gonna-give-you-up-atinge-recorde-no-youtube/)
+
+[Imagem do ursinho](https://www.researchgate.net/figure/A-conventional-AM-halftone-image-the-dot-size-is-exaggerated_fig3_236121083)
+
+
+

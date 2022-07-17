@@ -42,10 +42,7 @@ Desta forma, alguns tipos de margens se tornaram populares:
 
 
 # Blur de Gauss
-Um Blur de Gauss é obtido através da aplicação de um Kernel gerado através de uma função de Gauss, do tipo:
-
-{\displaystyle G(x,y)={\frac {1}{2\pi \sigma ^{2}}}e^{-{\frac {x^{2}+y^{2}}{2\sigma ^{2}}}}}
-
+Um Blur de Gauss é obtido através da aplicação de um Kernel gerado através de uma função de Gauss.
 Uma função de Gauss de duas dimensões é obtida através do produto de duas funções de Gauss, uma em cada dimensão
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![CodeCogsEqn (7)](https://user-images.githubusercontent.com/62638872/179392969-00f6c376-c588-4144-a483-76870f7926e0.gif)

@@ -1,3 +1,12 @@
+# Para que serve o Blur?
+Dentre alguns usos da borragem estão:
+
+
+* Diminuir o tamanho das imagens, ajudando na compactação
+* Diminuir o ruído, pixels mortos, e outros barulhos que possam existir
+* Uso na fotografia para realçar elementos que o artista achar pertinente
+
+
 # Blur de Média
 O Blur de Média é obtido através da média dos pixels adjacentes, podendo ser eles todos os que estão ao redor do pixel central, incluindo diagonais e ele mesmo (chamado de Box Blur), ou somente aqueles imediatamente aos seus lados:
 
@@ -8,6 +17,15 @@ O Blur de Média é obtido através da média dos pixels adjacentes, podendo ser
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/62638872/179389674-48aa878e-ea8c-4f8f-8f7b-e0fa736f552c.png)
 
+Uma imagem que passou por 45 iterações do Box Blur:
+
+![rickbox45](https://user-images.githubusercontent.com/62638872/179394009-6c235080-cb25-4550-9c8d-dd22d00102af.jpg)
+
+Agora a mesma imagem, mas que passou por 45 iterações de uma Blur de Média Normal:
+![rick_media45](https://user-images.githubusercontent.com/62638872/179394012-360108dd-82b6-4610-8892-6b4d440bae7a.jpg)
+
+
+Como podemos ver, o Box Blur tende a borrar mais, pelo menos em imagens com muitas cores.
 ## Margens
 Como discutido anteriormente, se não adicionarmos margens às nossas matrizes elas irão diminuir de tamanho a cada iteração. Efeitos de não adicionar bordas, à esquerda a imagem original, à direita uma imagem que foi feita convolução 8 vezes com pouco ou nenhuma margem:
 

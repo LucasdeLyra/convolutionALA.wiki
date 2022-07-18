@@ -39,7 +39,7 @@ Desta forma, alguns tipos de margens se tornaram populares:
 2. Duplicar os pixels mais externos de nossa imagem
 3. Colar os pixels mais à direita no lado esquerdo da imagem, e vice-versa, esta opção é boa caso queiramos colocar imagens uma ao lado da outra
 
-Duas imagens que passaram pelo mesmo filtro de média, mas o da esquerda utilizando a estratégia 1. enquanto o da direita a estratégia 2. Veja como o da direita parece uma borragem mais fiel.
+Um mesmo quadro que passou pelo mesmo filtro de média, mas o de cima utilizando a estratégia "1." enquanto o de baixo a estratégia "2.". Veja como o da baixo se parece mais com o esperado de uma borragem.
 
 
 ![cucuc299](https://user-images.githubusercontent.com/62638872/179433731-85b214f8-b77f-4952-a873-775a7ef80163.jpg)
